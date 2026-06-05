@@ -3,7 +3,15 @@
 This is the starter repo for the Module 7 Week B Integration Task. **The integrated evaluation report you produce here is the M7 deliverable.**
 
 The full integration guide is at <a href="https://levelup-applied-ai.github.io/aispire-14005-pages/modules/module-7/496c1c2b" target="_blank">the integration guide page</a> — read it first.
+## Summarization Evaluation (Integration 7B)
 
+This repository also includes an abstractive summarization evaluation pipeline implemented in `summarize.py`. The evaluation uses the Hugging Face summarization model `sshleifer/distilbart-cnn-6-6`, a distilled BART encoder–decoder model fine-tuned for CNN/DailyMail-style news summarization. The pipeline generates summaries for a corpus of 120 tech and entertainment news articles from Module 6 and evaluates them against the reference summaries provided in `data/tech_news_summaries_reference.csv` using ROUGE-1, ROUGE-2, and ROUGE-L F1 metrics.
+
+To re-run the full summarization evaluation and regenerate `summary_predictions.csv` and `summary_metrics.json`, run:
+
+```bash
+make summarize
+```
 ## Quick start
 
 ```bash
