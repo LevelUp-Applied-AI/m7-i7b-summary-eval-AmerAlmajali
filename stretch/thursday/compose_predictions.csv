@@ -1,0 +1,21 @@
+qid,question,strategy_a_pred,strategy_b_pred,gold_answer,strategy_a_em,strategy_a_f1,strategy_b_em,strategy_b_f1
+Q01,In what year did Roman Polanski flee the United States before sentencing?,1978,1977,1978,1,1.0,0,0.0
+Q02,What film earned Roman Polanski the Academy Award for Best Director?,The Pianist,NEW,The Pianist,1,1.0,0,0.0
+Q03,Why did prosecutors argue it would be a miscarriage of justice to let Polanski go free?,"""drugged and raped a 13-year-old child",to avoid being arrested if he enters the United States,drugged and raped a 13-year-old child,1,1.0,0,0.0
+Q04,At whose house did the alleged photo shoot incident involving Polanski take place?,Los Angeles,Zurich,Jack Nicholson,0,0.0,0,0.0
+Q05,How many industry heavyweights had signed the online petition in support of Polanski by Tuesday?,up to become a famous director and married,32,more than 130,0,0.0,0,0.0
+Q06,What did Swiss filmmaker Otto Weisser say he felt upon learning of Polanski's arrest?,married,he made a little mistake 32 years ago,I am ashamed to be Swiss,0,0.0,0,0.0
+Q07,What TV show most notably used Mat Kearney's song Breathe In Breathe Out?,CNN,CNN,Grey's Anatomy,0,0.0,0,0.0
+Q08,In which city did Mat Kearney write the title track of City of Black and White?,Istanbul,Columbia,Istanbul,1,1.0,0,0.0
+Q09,Which two Pirates of the Caribbean films did Derek Mears work on as a stuntman?,DVD,Jason Voorhees,Pirates of the Caribbean,0,0.0,0,0.0
+Q10,What horror film did Derek Mears co-star in before Friday the 13th?,DVD,Jason Voorhees,The Hills Have Eyes II,0,0.0,0,0.0
+Q11,What was the financial loss amount reported to the Internet Crime Complaint Center in 2008?,$264.6 million,"3,200",$264.6 million,1,1.0,0,0.0
+Q12,According to the Indiana University study in 2005 what was the success rate of phishing attacks on social networks?,70 percent,ample opportunity to find more victims,70 percent,1,1.0,0,0.0
+Q13,What is the five-year survival rate when breast cancer is caught before it spreads?,97 percent,clinical breast exam every three years,97 percent,1,1.0,0,0.0
+Q14,How many people were killed in the grenade attack at the casino in Monterrey?,20,40,At least 40,0,0.0,0,0.5
+Q15,Which two criminal organizations were vying for control of trafficking routes in Nuevo Leon?,The Gulf Cartel and Los Zetas,terror and barbarism,The Gulf Cartel and Los Zetas,1,1.0,0,0.25
+Q16,Where did Roberto Cavalli open his first boutique in 1972?,Saint Tropez,Los Angeles to Sydney,Saint Tropez,1,1.0,0,0.0
+Q17,Who designed Michelle Obama's inaugural gown?,Jason Wu,Jason Wu,Jason Wu,1,1.0,1,1.0
+Q18,Which browser does the article's author recommend instead of Internet Explorer?,human-created,Chris Pirillo,Firefox,0,0.0,0,0.0
+Q19,In which film did Robert Duvall play the role of Boo Radley?,The Rain People,"The Godfather"" and ""Apocalypse Now""",To Kill a Mockingbird,0,0.0,0,0.0
+Q20,Which classical album recorded by Pavarotti was the first to reach number one on Britain's pop charts?,The Essential Pavarotti,Luciano Pavarotti,The Essential Pavarotti,1,1.0,0,0.5
